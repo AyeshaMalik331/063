@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .a{
+    background-color: blueviolet;
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    position: sticky;
+}
+
+/* img{
+    float: left;
+    width: 100px;
+    height: 40px;
+} */
+    </style>
+</head>
+<body>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias quasi rem saepe iste provident facilis porro repudiandae laborum, asperiores expedita quod neque nihil sunt doloremque in fuga illum perspiciatis sit.</p>
+    <div class="a">static</div>
+    <div class="b">absolute</div>
+    <div class="c">fixed</div>
+    <div class="d">relative</div>
+    <div class="e">sticky</div>
+
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Accusamus hic aspernatur eos molestiae quae dolorum exercitationem ex, recusandae quasi sunt aperiam optio reprehenderit sapiente voluptas fugiat? Molestias incidunt commodi numquam?</p>
+
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Optio id quae rerum consectetur dolore cumque, similique accusantium officia. Iste itaque nisi temporibus eos qui. Eius, est reiciendis! Provident, velit dignissimos!</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus voluptatum a aspernatur aliquam, omnis ea! Reiciendis tempore, error, consectetur tenetur quae animi molestiae cumque voluptates, earum similique suscipit id illo! Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo ipsa culpa recusandae est sapiente saepe tempora nesciunt modi. Quia ratione autem aliquid sequi perspiciatis! Ab corrupti amet tempore ducimus magnam?Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nam nulla quod a labore? Totam, repellat. Nisi magni ipsum a culpa minima dicta! Cum corrupti, reiciendis suscipit officiis molestiae ratione libero?</p>
+
+
+    <p>Vel quas, latque ullam eius dignissimos iusto repellendus inventore corporis officia quia odio fugit ratione error debitis ducimus aspernatur ex itaque accusantium consectetur, illo et dolore id? In, quaerat debitis.
+    Amet possimus dicta accusantium asperiores id placeat quos ut officiis, sint itaque pariatur voluptate veritatis quae sed perspiciatis natus molestiae repudiandae dolor dignissimos nesciunt libero doloribus labore consequatur necessitatibus. Impedit!
+    Magnam repudiandae architecto, veritatis delectus et aliquam nemo facilis beatae a est ducimus saepe velit sunt molestiae. Ullam nulla quidem veniam nemo, voluptates, voluptas nam excepturi accusantium explicabo, totam voluptatum!
+    Odio explicabo quam nesciunt, aliquid molestiae voluptas maxime excepturi doloribus sapiente voluptatem delectus, quos provident, temporibus magnam architecto. Repudiandae odio autem similique neque possimus earum officiis sed commodi dolore reprehenderit.
+    Voluptas voluptatem eaque deserunt ut ea nobis vero obcaecati, eum mollitia reprehenderit eveniet corrupt   </p>
+    
+    
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet autem libero delectus, incidunt dolorum quam architecto moestiae! Animi, libero voluptates corporis aliquam hic, officia, ipsum vel ex ratione ducimus voluptatem.
+i quaerat tenetur esse? Earum quo voluptas recusandae esse eum totam rem minus iure nam assumenda. Quaerat!
+    Dolor accusantium mollitia numquam nisi nam maxime maiores neque, qui earum alias. Qui minus dicta harum sint inventore nam mollitia, asperiores quisquam similique quam illo nulla unde odit aperiam. Minus!
+    Distinctio numquam, nam ipsa voluptas quibusdam accusamus qui, ratione velit a maiores blanditiis minima voluptates veniam recusandae error delectus sint nesciunt iste beatae? Ad voluptatem nesciunt, quibusdam cum laboriosam veritatis?
+    Porro deserunt cum, architecto quod officia accusantium aliquam dolorem quidem maxime earum pariatur ducimus aperiam beatae. Vero aut at voluptates ipsa accusamus distinctio iure, praesentium debitis consectetur amet tenetur esse.
+    Quia expedita nesciunt perspiciatis maiores alias impedit fuga corporis eaque totam aperiam ratione cumque eligendi distinctio blanditiis aut ullam, tempore libero quasi consectetur consequuntur repellat adipisci voluptatum asperiores. Illo, nostrum.</p>
+
+    <p>Vel quas, latque ullam eius dignissimos iusto repellendus inventore corporis officia quia odio fugit ratione error debitis ducimus aspernatur ex itaque accusantium consectetur, illo et dolore id? In, quaerat debitis.
+    Amet possimus dicta accusantium asperiores id placeat quos ut officiis, sint itaque pariatur voluptate veritatis quae sed perspiciatis natus molestiae repudiandae dolor dignissimos nesciunt libero doloribus labore consequatur necessitatibus. Impedit!
+    Magnam repudiandae architecto, veritatis delectus et aliquam nemo facilis beatae a est ducimus saepe velit sunt molestiae. Ullam nulla quidem veniam nemo, voluptates, voluptas nam excepturi accusantium explicabo, totam voluptatum!
+    Odio explicabo quam nesciunt, aliquid molestiae voluptas maxime excepturi doloribus sapiente voluptatem delectus, quos provident, temporibus magnam architecto. Repudiandae odio autem similique neque possimus earum officiis sed commodi dolore reprehenderit.
+    Voluptas voluptatem eaque deserunt ut ea nobis vero obcaecati, eum mollitia reprehenderit eveniet corrupt   </p>
+
+    <br> <br> <br>
+
+   <!-- Image with float -->
+
+        
+<p><img src="img 1.jfif" alt="image">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consectetur laborum rem deserunt incidunt quod? Natus ut vel quibusdam id expedita enim, ducimus ullam pariatur quo voluptate dolor? Perferendis, placeat at!</p>
+
+</body>
+
+</html>

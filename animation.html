@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+.container {
+    width: 97vw; 
+    height: 100vh;
+    background-color: rgb(214, 172, 202);
+    border: 2px solid black;
+    position: relative;
+}
+
+ .box {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(227, 250, 215);
+    border: 2px solid black;
+    border-radius: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    animation: moveCircular 5s ; /* Circular movement */
+    transform-origin: center; /* Rotate around its own center */
+} 
+
+/* Keyframes for circular motion */
+ @keyframes moveCircular {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg); background-image: url(imag3.jpg); /* Start at the right */
+    }
+    25% {
+        transform: translate(-50%, -50%) rotate(90deg);background-image: url(images.jpg); /* Move down */
+    }
+    50% {
+        transform: translate(-50%, -50%) rotate(180deg) ;background-image: url(images\ \(1\).jpg);/* Move left */
+    }
+    75% {
+        transform: translate(-50%, -50%) rotate(270deg) ; background-image: url(images\ \(2\).jpg);/*ve up */
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);background-image: url(download.jpg); /* Complete the circle */
+    }
+} 
+    </style>
+</head>
+<body>
+    <div class="container">
+      <div class='box'></div>
+    </div>
+</body>
+</html>

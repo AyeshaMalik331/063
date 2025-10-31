@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function login(){
+            a = document.getElementById("n1").value;
+            b = document.getElementById("n2").value;
+
+            if(a=="" || b=="")
+            {
+                alert("All field are mendatory!");
+                return false;
+            }
+            else{
+                return true;
+            }
+           
+        }
+    </script>
+</head>
+<body>
+    <form onsubmit="return login()" action="wlcome.html" >
+        username: <input type="text" id="n1" ><br><br>
+        password: <input type="password" id="n2"><br><br>
+        email: <input type="email" required>
+        <input type="submit" value="login">
+    </form>
+</body>
+</html>
